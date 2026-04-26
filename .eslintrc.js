@@ -17,3 +17,5 @@ module.exports = {
         "eqeqeq": "error"
     }
 };
+
+// Contributed via automated bounty system
